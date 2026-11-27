@@ -79,17 +79,6 @@ Bacharelado em Ciência da Computação
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pepep290&show_icons=true&theme=tokyonight&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pepep290&layout=compact&theme=tokyonight)
-
-</div>
-
----
 
 ## 📫 Entre em contato
 
@@ -98,5 +87,3 @@ Bacharelado em Ciência da Computação
 💻 **GitHub:** [@pepep290](https://github.com/pepep290)
 
 ---
-
-⭐ *Sempre aprendendo, desenvolvendo e explorando novas possibilidades através da tecnologia.*
